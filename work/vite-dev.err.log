@@ -1,0 +1,3492 @@
+X [ERROR] Cannot read directory "../../../..": Access is denied.
+
+X [ERROR] Could not resolve "./cjs/react.development.js"
+
+    node_modules/.pnpm/react@18.3.1/node_modules/react/index.js:6:27:
+      6 │   module.exports = require('./cjs/react.development.js');
+        ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./cjs/react-dom.development.js"
+
+    node_modules/.pnpm/react-dom@18.3.1_react@18.3.1/node_modules/react-dom/index.js:37:27:
+      37 │   module.exports = require('./cjs/react-dom.development.js');
+         ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/index.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:8:23:
+      8 │ import * as index from './icons/index.js';
+        ╵                        ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./FunctionsClient"
+
+    node_modules/.pnpm/@supabase+functions-js@2.108.2/node_modules/@supabase/functions-js/dist/module/index.js:1:32:
+      1 │ export { FunctionsClient } from './FunctionsClient';
+        ╵                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./types"
+
+    node_modules/.pnpm/@supabase+functions-js@2.108.2/node_modules/@supabase/functions-js/dist/module/index.js:2:110:
+      2 │ ...nsHttpError, FunctionsRelayError, FunctionRegion, } from './types';
+        ╵                                                             ~~~~~~~~~
+
+X [ERROR] Could not resolve "./GoTrueAdminApi"
+
+    node_modules/.pnpm/@supabase+auth-js@2.108.2/node_modules/@supabase/auth-js/dist/module/index.js:1:27:
+      1 │ import GoTrueAdminApi from './GoTrueAdminApi';
+        ╵                            ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./RealtimeClient"
+
+    node_modules/.pnpm/@supabase+realtime-js@2.108.2/node_modules/@supabase/realtime-js/dist/module/index.js:1:27:
+      1 │ import RealtimeClient from './RealtimeClient';
+        ╵                            ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/alarm-clock-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:10:188:
+      10 │ ...lt as LucideAlarmClockCheck } from './icons/alarm-clock-check.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./GoTrueClient"
+
+    node_modules/.pnpm/@supabase+auth-js@2.108.2/node_modules/@supabase/auth-js/dist/module/index.js:2:25:
+      2 │ import GoTrueClient from './GoTrueClient';
+        ╵                          ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./RealtimeChannel"
+
+    node_modules/.pnpm/@supabase+realtime-js@2.108.2/node_modules/@supabase/realtime-js/dist/module/index.js:2:148:
+      2 │ ...SCRIBE_STATES, REALTIME_CHANNEL_STATES, } from './RealtimeChannel';
+        ╵                                                   ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/alarm-clock-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:11:188:
+      11 │ ...default as LucideAlarmMinus } from './icons/alarm-clock-minus.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./AuthAdminApi"
+
+    node_modules/.pnpm/@supabase+auth-js@2.108.2/node_modules/@supabase/auth-js/dist/module/index.js:3:25:
+      3 │ import AuthAdminApi from './AuthAdminApi';
+        ╵                          ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./RealtimePresence"
+
+    node_modules/.pnpm/@supabase+realtime-js@2.108.2/node_modules/@supabase/realtime-js/dist/module/index.js:3:67:
+      3 │ ...ce, { REALTIME_PRESENCE_LISTEN_EVENTS, } from './RealtimePresence';
+        ╵                                                  ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/alarm-clock-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:12:182:
+      12 │ ..., default as LucideAlarmPlus } from './icons/alarm-clock-plus.js';
+         ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./AuthClient"
+
+    node_modules/.pnpm/@supabase+auth-js@2.108.2/node_modules/@supabase/auth-js/dist/module/index.js:4:23:
+      4 │ import AuthClient from './AuthClient';
+        ╵                        ~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./lib/websocket-factory"
+
+    node_modules/.pnpm/@supabase+realtime-js@2.108.2/node_modules/@supabase/realtime-js/dist/module/index.js:4:29:
+      4 │ import WebSocketFactory from './lib/websocket-factory';
+        ╵                              ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-a-z.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:13:179:
+      13 │ ..., default as LucideArrowDownAz } from './icons/arrow-down-a-z.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./lib/types"
+
+    node_modules/.pnpm/@supabase+auth-js@2.108.2/node_modules/@supabase/auth-js/dist/module/index.js:6:14:
+      6 │ export * from './lib/types';
+        ╵               ~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-wide-narrow.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:14:194:
+      14 │ ...efault as SortDescIcon } from './icons/arrow-down-wide-narrow.js';
+         ╵                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./lib/errors"
+
+    node_modules/.pnpm/@supabase+auth-js@2.108.2/node_modules/@supabase/auth-js/dist/module/index.js:7:14:
+      7 │ export * from './lib/errors';
+        ╵               ~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-z-a.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:15:179:
+      15 │ ..., default as LucideArrowDownZa } from './icons/arrow-down-z-a.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./lib/locks"
+
+    node_modules/.pnpm/@supabase+auth-js@2.108.2/node_modules/@supabase/auth-js/dist/module/index.js:8:106:
+      8 │ ...ror, internals as lockInternals, processLock, } from './lib/locks';
+        ╵                                                         ~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-a-z.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:16:167:
+      16 │ ...UpAZ, default as LucideArrowUpAz } from './icons/arrow-up-a-z.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-narrow-wide.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:17:185:
+      17 │ ..., default as SortAscIcon } from './icons/arrow-up-narrow-wide.js';
+         ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-z-a.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:18:167:
+      18 │ ...UpZA, default as LucideArrowUpZa } from './icons/arrow-up-z-a.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/axis-3d.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:19:149:
+      19 │ ...LucideAxis3D, default as LucideAxis3d } from './icons/axis-3d.js';
+         ╵                                                 ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:20:167:
+      20 │ ...Verified, default as VerifiedIcon } from './icons/badge-check.js';
+         ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/between-horizontal-end.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:21:230:
+      21 │ ...deBetweenHorizontalEnd } from './icons/between-horizontal-end.js';
+         ╵                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/between-horizontal-start.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:22:242:
+      22 │ ...tweenHorizontalStart } from './icons/between-horizontal-start.js';
+         ╵                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:23:179:
+      23 │ ...ed, default as LucideBookTemplate } from './icons/book-dashed.js';
+         ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/braces.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:24:164:
+      24 │ ...deBraces, default as LucideCurlyBraces } from './icons/braces.js';
+         ╵                                                  ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/captions.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:25:164:
+      25 │ ... Subtitles, default as SubtitlesIcon } from './icons/captions.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-area.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:26:167:
+      26 │ ...aChart, default as LucideChartArea } from './icons/chart-area.js';
+         ╵                                              ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-bar-big.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:27:209:
+      27 │ ...g, default as LucideChartBarBig } from './icons/chart-bar-big.js';
+         ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-bar.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:28:191:
+      28 │ ...rizontal, default as LucideChartBar } from './icons/chart-bar.js';
+         ╵                                               ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-candlestick.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:29:209:
+      29 │ ...t as LucideChartCandlestick } from './icons/chart-candlestick.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-column-big.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:30:188:
+      30 │ ...ault as LucideChartColumnBig } from './icons/chart-column-big.js';
+         ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-column-increasing.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:31:203:
+      31 │ ...ChartColumnIncreasing } from './icons/chart-column-increasing.js';
+         ╵                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-column.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:32:173:
+      32 │ ...t3, default as LucideChartColumn } from './icons/chart-column.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:33:167:
+      33 │ ...rtLine, default as LucideLineChart } from './icons/chart-line.js';
+         ╵                                              ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-no-axes-column-increasing.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:34:218:
+      34 │ ...umnIncreasing } from './icons/chart-no-axes-column-increasing.js';
+         ╵                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-no-axes-column.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:35:191:
+      35 │ ... LucideChartNoAxesColumn } from './icons/chart-no-axes-column.js';
+         ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-no-axes-gantt.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:36:191:
+      36 │ ...fault as LucideGanttChart } from './icons/chart-no-axes-gantt.js';
+         ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-pie.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:37:161:
+      37 │ ...s PieChart, default as PieChartIcon } from './icons/chart-pie.js';
+         ╵                                               ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-scatter.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:38:185:
+      38 │ ...rt, default as ScatterChartIcon } from './icons/chart-scatter.js';
+         ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-alert.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:39:179:
+      39 │ ...le, default as LucideCircleAlert } from './icons/circle-alert.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:40:203:
+      40 │ ...lt as LucideCircleArrowDown } from './icons/circle-arrow-down.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:41:203:
+      41 │ ...lt as LucideCircleArrowLeft } from './icons/circle-arrow-left.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-out-down-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:42:248:
+      42 │ ...leArrowOutDownLeft } from './icons/circle-arrow-out-down-left.js';
+         ╵                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-out-down-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:43:254:
+      43 │ ...ArrowOutDownRight } from './icons/circle-arrow-out-down-right.js';
+         ╵                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-out-up-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:44:236:
+      44 │ ...CircleArrowOutUpLeft } from './icons/circle-arrow-out-up-left.js';
+         ╵                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-out-up-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:45:242:
+      45 │ ...rcleArrowOutUpRight } from './icons/circle-arrow-out-up-right.js';
+         ╵                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:46:209:
+      46 │ ... as LucideCircleArrowRight } from './icons/circle-arrow-right.js';
+         ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-arrow-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:47:191:
+      47 │ ...efault as LucideCircleArrowUp } from './icons/circle-arrow-up.js';
+         ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-check-big.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:48:188:
+      48 │ ...ault as LucideCircleCheckBig } from './icons/circle-check-big.js';
+         ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:49:182:
+      49 │ ...e2, default as LucideCircleCheck } from './icons/circle-check.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-chevron-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:50:215:
+      50 │ ...s LucideCircleChevronDown } from './icons/circle-chevron-down.js';
+         ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-chevron-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:51:215:
+      51 │ ...s LucideCircleChevronLeft } from './icons/circle-chevron-left.js';
+         ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-chevron-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:52:221:
+      52 │ ...LucideCircleChevronRight } from './icons/circle-chevron-right.js';
+         ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-chevron-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:53:203:
+      53 │ ...lt as LucideCircleChevronUp } from './icons/circle-chevron-up.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-divide.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:54:185:
+      54 │ ..., default as LucideDivideCircle } from './icons/circle-divide.js';
+         ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-gauge.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:55:179:
+      55 │ ...ge, default as LucideGaugeCircle } from './icons/circle-gauge.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-help.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:56:173:
+      56 │ ...Help, default as LucideHelpCircle } from './icons/circle-help.js';
+         ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:57:179:
+      57 │ ...rcle, default as MinusCircleIcon } from './icons/circle-minus.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-parking-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:58:209:
+      58 │ ...lt as ParkingCircleOffIcon } from './icons/circle-parking-off.js';
+         ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-parking.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:59:191:
+      59 │ ..., default as ParkingCircleIcon } from './icons/circle-parking.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-pause.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:60:179:
+      60 │ ...rcle, default as PauseCircleIcon } from './icons/circle-pause.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-percent.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:61:191:
+      61 │ ..., default as PercentCircleIcon } from './icons/circle-percent.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-play.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:62:173:
+      62 │ ...Circle, default as PlayCircleIcon } from './icons/circle-play.js';
+         ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:63:173:
+      63 │ ...Circle, default as PlusCircleIcon } from './icons/circle-plus.js';
+         ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-power.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:64:179:
+      64 │ ...rcle, default as PowerCircleIcon } from './icons/circle-power.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-slash-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:65:188:
+      65 │ ...default as LucideCircleSlashed } from './icons/circle-slash-2.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-stop.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:66:173:
+      66 │ ...Circle, default as StopCircleIcon } from './icons/circle-stop.js';
+         ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-user-round.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:67:191:
+      67 │ ... default as UserCircle2Icon } from './icons/circle-user-round.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-user.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:68:173:
+      68 │ ...Circle, default as UserCircleIcon } from './icons/circle-user.js';
+         ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:69:155:
+      69 │ ...t as XCircle, default as XCircleIcon } from './icons/circle-x.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-pen-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:70:215:
+      70 │ ...s LucideClipboardSignature } from './icons/clipboard-pen-line.js';
+         ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-pen.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:71:188:
+      71 │ ..., default as LucideClipboardPen } from './icons/clipboard-pen.js';
+         ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-download.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:72:191:
+      72 │ ...default as LucideDownloadCloud } from './icons/cloud-download.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-upload.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:73:179:
+      73 │ ...loud, default as UploadCloudIcon } from './icons/cloud-upload.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/code-xml.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:74:149:
+      74 │ ...ucideCode2, default as LucideCodeXml } from './icons/code-xml.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/columns-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:75:158:
+      75 │ ...eColumns, default as LucideColumns2 } from './icons/columns-2.js';
+         ╵                                               ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/columns-3.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:76:182:
+      76 │ ...ght, default as PanelsLeftRightIcon } from './icons/columns-3.js';
+         ╵                                               ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/contact-round.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:77:173:
+      77 │ ..., default as LucideContactRound } from './icons/contact-round.js';
+         ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/diamond-percent.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:78:197:
+      78 │ ...default as PercentDiamondIcon } from './icons/diamond-percent.js';
+         ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/earth.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:79:146:
+      79 │ ...as LucideEarth, default as LucideGlobe2 } from './icons/earth.js';
+         ╵                                                   ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ellipsis-vertical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:80:197:
+      80 │ ...default as MoreVerticalIcon } from './icons/ellipsis-vertical.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ellipsis.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:81:179:
+      81 │ ...ontal, default as MoreHorizontalIcon } from './icons/ellipsis.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-axis-3d.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:82:173:
+      82 │ ...s3D, default as LucideFileAxis3d } from './icons/file-axis-3d.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-chart-column-increasing.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:83:224:
+      83 │ ...ColumnIncreasing } from './icons/file-chart-column-increasing.js';
+         ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-chart-column.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:84:197:
+      84 │ ...lt as LucideFileChartColumn } from './icons/file-chart-column.js';
+         ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-chart-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:85:191:
+      85 │ ...efault as LucideFileLineChart } from './icons/file-chart-line.js';
+         ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-chart-pie.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:86:185:
+      86 │ ... default as LucideFilePieChart } from './icons/file-chart-pie.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-cog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:87:158:
+      87 │ ...deFileCog, default as LucideFileCog2 } from './icons/file-cog.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-pen-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:88:185:
+      88 │ ... default as LucideFileSignature } from './icons/file-pen-line.js';
+         ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/file-pen.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:89:158:
+      89 │ ...deFileEdit, default as LucideFilePen } from './icons/file-pen.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/folder-cog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:90:170:
+      90 │ ...erCog, default as LucideFolderCog2 } from './icons/folder-cog.js';
+         ╵                                              ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/folder-pen.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:91:170:
+      91 │ ...erEdit, default as LucideFolderPen } from './icons/folder-pen.js';
+         ╵                                              ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/git-commit-horizontal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:92:197:
+      92 │ ...cideGitCommitHorizontal } from './icons/git-commit-horizontal.js';
+         ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/grid-2x2-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:93:179:
+      93 │ ...s, default as LucideGrid2x2Plus } from './icons/grid-2x2-plus.js';
+         ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/grid-2x2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:94:155:
+      94 │ ...ideGrid2X2, default as LucideGrid2x2 } from './icons/grid-2x2.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/grid-3x3.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:95:216:
+      95 │ ...ideGrid3X3, default as LucideGrid3x3 } from './icons/grid-3x3.js';
+         ╵                                                ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/hand-helping.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:96:179:
+      96 │ ...ng, default as LucideHelpingHand } from './icons/hand-helping.js';
+         ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/house.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:97:140:
+      97 │ ...t as LucideHome, default as LucideHouse } from './icons/house.js';
+         ╵                                                   ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ice-cream-bowl.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:98:176:
+      98 │ ... default as LucideIceCreamBowl } from './icons/ice-cream-bowl.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ice-cream-cone.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:99:173:
+      99 │ ... default as LucideIceCreamCone } from './icons/ice-cream-cone.js';
+         ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/indent-decrease.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:100:176:
+      100 │ ...dent, default as OutdentIcon } from './icons/indent-decrease.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/indent-increase.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:101:173:
+      101 │ ...ault as LucideIndentIncrease } from './icons/indent-increase.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/laptop-minimal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:102:173:
+      102 │ ...efault as LucideLaptopMinimal } from './icons/laptop-minimal.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/layers.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:103:152:
+      103 │ ...ucideLayers, default as LucideLayers3 } from './icons/layers.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/loader-circle.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:104:170:
+      104 │ ... default as LucideLoaderCircle } from './icons/loader-circle.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/lock-keyhole-open.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:105:197:
+      105 │ ...fault as UnlockKeyholeIcon } from './icons/lock-keyhole-open.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/lock-open.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:106:155:
+      106 │ ...t as Unlock, default as UnlockIcon } from './icons/lock-open.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/mic-vocal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:107:149:
+      107 │ ... MicVocal, default as MicVocalIcon } from './icons/mic-vocal.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/move-3d.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:108:149:
+      108 │ ...ult as Move3d, default as Move3dIcon } from './icons/move-3d.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/octagon-alert.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:109:185:
+      109 │ ...t, default as OctagonAlertIcon } from './icons/octagon-alert.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/octagon-pause.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:110:185:
+      110 │ ...n, default as PauseOctagonIcon } from './icons/octagon-pause.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/octagon-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:111:161:
+      111 │ ... XOctagon, default as XOctagonIcon } from './icons/octagon-x.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/paintbrush-vertical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:112:200:
+      112 │ ...s PaintbrushVerticalIcon } from './icons/paintbrush-vertical.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panel-bottom-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:113:221:
+      113 │ ... PanelBottomInactiveIcon } from './icons/panel-bottom-dashed.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panel-left-close.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:114:191:
+      114 │ ...default as SidebarCloseIcon } from './icons/panel-left-close.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panel-left-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:115:209:
+      115 │ ...t as PanelLeftInactiveIcon } from './icons/panel-left-dashed.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panel-left-open.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:116:185:
+      116 │ ..., default as SidebarOpenIcon } from './icons/panel-left-open.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panel-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:117:161:
+      117 │ ...s Sidebar, default as SidebarIcon } from './icons/panel-left.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panel-right-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:118:215:
+      118 │ ...as PanelRightInactiveIcon } from './icons/panel-right-dashed.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panel-top-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:119:203:
+      119 │ ...ult as PanelTopInactiveIcon } from './icons/panel-top-dashed.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/panels-top-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:120:170:
+      120 │ ...default as PanelsTopLeftIcon } from './icons/panels-top-left.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/pen-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:121:149:
+      121 │ ... as PenLine, default as PenLineIcon } from './icons/pen-line.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/pen.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:122:137:
+      122 │ ...ePen, default as Pen, default as PenIcon } from './icons/pen.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/plug-zap.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:123:158:
+      123 │ ...lugZap2Icon, default as PlugZapIcon } from './icons/plug-zap.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/rectangle-ellipsis.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:124:191:
+      124 │ ... as RectangleEllipsisIcon } from './icons/rectangle-ellipsis.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/rotate-3d.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:125:161:
+      125 │ ... Rotate3d, default as Rotate3dIcon } from './icons/rotate-3d.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/rows-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:126:140:
+      126 │ ...ult as Rows2Icon, default as RowsIcon } from './icons/rows-2.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/rows-3.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:127:173:
+      127 │ ...efault as Rows3, default as Rows3Icon } from './icons/rows-3.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/scale-3d.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:128:155:
+      128 │ ... as Scale3d, default as Scale3dIcon } from './icons/scale-3d.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/send-horizontal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:129:194:
+      129 │ ...efault as SendHorizontalIcon } from './icons/send-horizontal.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/shield-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:130:167:
+      130 │ ... as ShieldX, default as ShieldXIcon } from './icons/shield-x.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/sliders-vertical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:131:179:
+      131 │ ...ault as SlidersVerticalIcon } from './icons/sliders-vertical.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/sparkles.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:132:152:
+      132 │ ...ault as Stars, default as StarsIcon } from './icons/sparkles.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-activity.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:133:197:
+      133 │ ...efault as SquareActivityIcon } from './icons/square-activity.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-down-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:134:227:
+      134 │ ...uareArrowDownLeftIcon } from './icons/square-arrow-down-left.js';
+          ╵                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-down-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:135:233:
+      135 │ ...reArrowDownRightIcon } from './icons/square-arrow-down-right.js';
+          ╵                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:136:203:
+      136 │ ...ult as SquareArrowDownIcon } from './icons/square-arrow-down.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:137:203:
+      137 │ ...ult as SquareArrowLeftIcon } from './icons/square-arrow-left.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-out-down-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:138:248:
+      138 │ ...owOutDownLeftIcon } from './icons/square-arrow-out-down-left.js';
+          ╵                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-out-down-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:139:254:
+      139 │ ...OutDownRightIcon } from './icons/square-arrow-out-down-right.js';
+          ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-out-up-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:140:236:
+      140 │ ...eArrowOutUpLeftIcon } from './icons/square-arrow-out-up-left.js';
+          ╵                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-out-up-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:141:242:
+      141 │ ...rrowOutUpRightIcon } from './icons/square-arrow-out-up-right.js';
+          ╵                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:142:209:
+      142 │ ...t as SquareArrowRightIcon } from './icons/square-arrow-right.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-up-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:143:215:
+      143 │ ...s SquareArrowUpLeftIcon } from './icons/square-arrow-up-left.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-up-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:144:221:
+      144 │ ...SquareArrowUpRightIcon } from './icons/square-arrow-up-right.js';
+          ╵                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-arrow-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:145:191:
+      145 │ ...default as SquareArrowUpIcon } from './icons/square-arrow-up.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-asterisk.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:146:197:
+      146 │ ...efault as SquareAsteriskIcon } from './icons/square-asterisk.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-bottom-dashed-scissors.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:147:269:
+      147 │ ...edScissorsIcon } from './icons/square-bottom-dashed-scissors.js';
+          ╵                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-chart-gantt.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:148:306:
+      148 │ ...t as SquareGanttChartIcon } from './icons/square-chart-gantt.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-check-big.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:149:188:
+      149 │ ...fault as SquareCheckBigIcon } from './icons/square-check-big.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:150:182:
+      150 │ ...eck, default as SquareCheckIcon } from './icons/square-check.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-chevron-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:151:215:
+      151 │ ...as SquareChevronDownIcon } from './icons/square-chevron-down.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-chevron-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:152:215:
+      152 │ ...as SquareChevronLeftIcon } from './icons/square-chevron-left.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-chevron-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:153:221:
+      153 │ ... SquareChevronRightIcon } from './icons/square-chevron-right.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-chevron-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:154:203:
+      154 │ ...ult as SquareChevronUpIcon } from './icons/square-chevron-up.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-code.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:155:173:
+      155 │ ...eCode, default as SquareCodeIcon } from './icons/square-code.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-dashed-kanban.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:156:221:
+      156 │ ... SquareDashedKanbanIcon } from './icons/square-dashed-kanban.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-dashed-mouse-pointer.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:157:257:
+      157 │ ...MousePointerIcon } from './icons/square-dashed-mouse-pointer.js';
+          ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:158:176:
+      158 │ ...d, default as SquareDashedIcon } from './icons/square-dashed.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-divide.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:159:185:
+      159 │ ...e, default as SquareDivideIcon } from './icons/square-divide.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-dot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:160:167:
+      160 │ ...uareDot, default as SquareDotIcon } from './icons/square-dot.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-equal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:161:179:
+      161 │ ...ual, default as SquareEqualIcon } from './icons/square-equal.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-function.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:162:197:
+      162 │ ...efault as SquareFunctionIcon } from './icons/square-function.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-kanban.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:163:185:
+      163 │ ...n, default as SquareKanbanIcon } from './icons/square-kanban.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-library.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:164:191:
+      164 │ ... default as SquareLibraryIcon } from './icons/square-library.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-m.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:165:155:
+      165 │ ... as SquareM, default as SquareMIcon } from './icons/square-m.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-menu.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:166:173:
+      166 │ ...eMenu, default as SquareMenuIcon } from './icons/square-menu.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:167:179:
+      167 │ ...nus, default as SquareMinusIcon } from './icons/square-minus.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-mouse-pointer.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:168:188:
+      168 │ ... SquareMousePointerIcon } from './icons/square-mouse-pointer.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-parking-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:169:209:
+      169 │ ...t as SquareParkingOffIcon } from './icons/square-parking-off.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-parking.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:170:191:
+      170 │ ... default as SquareParkingIcon } from './icons/square-parking.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-pen.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:171:295:
+      171 │ ...uarePen, default as SquarePenIcon } from './icons/square-pen.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-percent.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:172:191:
+      172 │ ... default as SquarePercentIcon } from './icons/square-percent.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-pi.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:173:161:
+      173 │ ... SquarePi, default as SquarePiIcon } from './icons/square-pi.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-pilcrow.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:174:191:
+      174 │ ... default as SquarePilcrowIcon } from './icons/square-pilcrow.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-play.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:175:173:
+      175 │ ...ePlay, default as SquarePlayIcon } from './icons/square-play.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:176:173:
+      176 │ ...ePlus, default as SquarePlusIcon } from './icons/square-plus.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-power.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:177:179:
+      177 │ ...wer, default as SquarePowerIcon } from './icons/square-power.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-scissors.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:178:197:
+      178 │ ...efault as SquareScissorsIcon } from './icons/square-scissors.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-sigma.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:179:179:
+      179 │ ...gma, default as SquareSigmaIcon } from './icons/square-sigma.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-slash.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:180:179:
+      180 │ ...ash, default as SquareSlashIcon } from './icons/square-slash.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-split-horizontal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:181:239:
+      181 │ ...eSplitHorizontalIcon } from './icons/square-split-horizontal.js';
+          ╵                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-split-vertical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:182:227:
+      182 │ ...quareSplitVerticalIcon } from './icons/square-split-vertical.js';
+          ╵                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-terminal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:183:197:
+      183 │ ...efault as TerminalSquareIcon } from './icons/square-terminal.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-user-round.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:184:191:
+      184 │ ...default as UserSquare2Icon } from './icons/square-user-round.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-user.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:185:173:
+      185 │ ...quare, default as UserSquareIcon } from './icons/square-user.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/square-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:186:155:
+      186 │ ... as XSquare, default as XSquareIcon } from './icons/square-x.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/test-tube-diagonal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:187:188:
+      187 │ ...t as TestTubeDiagonalIcon } from './icons/test-tube-diagonal.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/text-select.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:188:182:
+      188 │ ...on, default as TextSelectionIcon } from './icons/text-select.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/tram-front.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:189:155:
+      189 │ ...amFront, default as TramFrontIcon } from './icons/tram-front.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/tree-palm.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:190:161:
+      190 │ ... TreePalm, default as TreePalmIcon } from './icons/tree-palm.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/triangle-alert.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:191:191:
+      191 │ ... default as TriangleAlertIcon } from './icons/triangle-alert.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/tv-minimal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:192:149:
+      192 │ ...Minimal, default as TvMinimalIcon } from './icons/tv-minimal.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/university.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:193:164:
+      193 │ ...ersity, default as UniversityIcon } from './icons/university.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/user-round-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:194:185:
+      194 │ ...fault as UserRoundCheckIcon } from './icons/user-round-check.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/user-round-cog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:195:173:
+      195 │ ..., default as UserRoundCogIcon } from './icons/user-round-cog.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/user-round-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:196:185:
+      196 │ ...fault as UserRoundMinusIcon } from './icons/user-round-minus.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/user-round-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:197:179:
+      197 │ ...default as UserRoundPlusIcon } from './icons/user-round-plus.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/user-round-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:198:161:
+      198 │ ...s UserX2, default as UserX2Icon } from './icons/user-round-x.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/user-round.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:199:155:
+      199 │ ...erRound, default as UserRoundIcon } from './icons/user-round.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/users-round.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:200:161:
+      200 │ ...Round, default as UsersRoundIcon } from './icons/users-round.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/utensils-crossed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:201:206:
+      201 │ ...ault as UtensilsCrossedIcon } from './icons/utensils-crossed.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/utensils.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:202:164:
+      202 │ ...s Utensils, default as UtensilsIcon } from './icons/utensils.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/wallet-minimal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:203:173:
+      203 │ ... default as WalletMinimalIcon } from './icons/wallet-minimal.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/wand-sparkles.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:204:164:
+      204 │ ...s, default as WandSparklesIcon } from './icons/wand-sparkles.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/a-arrow-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:205:94:
+      205 │ ...on, default as LucideAArrowDown } from './icons/a-arrow-down.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/a-arrow-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:206:88:
+      206 │ ...UpIcon, default as LucideAArrowUp } from './icons/a-arrow-up.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/a-large-small.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:207:97:
+      207 │ ..., default as LucideALargeSmall } from './icons/a-large-small.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/accessibility.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:208:103:
+      208 │ ...default as LucideAccessibility } from './icons/accessibility.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/activity.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:209:88:
+      209 │ ...vityIcon, default as LucideActivity } from './icons/activity.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/air-vent.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:210:85:
+      210 │ ...rVentIcon, default as LucideAirVent } from './icons/air-vent.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/airplay.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:211:85:
+      211 │ ...irplayIcon, default as LucideAirplay } from './icons/airplay.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/alarm-clock-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:212:103:
+      212 │ ...fault as LucideAlarmClockOff } from './icons/alarm-clock-off.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/alarm-clock.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:213:94:
+      213 │ ...con, default as LucideAlarmClock } from './icons/alarm-clock.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/alarm-smoke.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:214:94:
+      214 │ ...con, default as LucideAlarmSmoke } from './icons/alarm-smoke.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/album.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:215:79:
+      215 │ ...t as AlbumIcon, default as LucideAlbum } from './icons/album.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-center-horizontal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:216:127:
+      216 │ ...lignCenterHorizontal } from './icons/align-center-horizontal.js';
+          ╵                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-center-vertical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:217:121:
+      217 │ ...ideAlignCenterVertical } from './icons/align-center-vertical.js';
+          ╵                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-center.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:218:97:
+      218 │ ...n, default as LucideAlignCenter } from './icons/align-center.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-end-horizontal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:219:118:
+      219 │ ...ucideAlignEndHorizontal } from './icons/align-end-horizontal.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-end-vertical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:220:112:
+      220 │ ...as LucideAlignEndVertical } from './icons/align-end-vertical.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-distribute-center.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:221:157:
+      221 │ ...uteCenter } from './icons/align-horizontal-distribute-center.js';
+          ╵                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-distribute-end.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:222:148:
+      222 │ ...istributeEnd } from './icons/align-horizontal-distribute-end.js';
+          ╵                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-distribute-start.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:223:154:
+      223 │ ...ibuteStart } from './icons/align-horizontal-distribute-start.js';
+          ╵                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-justify-center.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:224:148:
+      224 │ ...ustifyCenter } from './icons/align-horizontal-justify-center.js';
+          ╵                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-justify-end.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:225:139:
+      225 │ ...ontalJustifyEnd } from './icons/align-horizontal-justify-end.js';
+          ╵                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-justify-start.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:226:145:
+      226 │ ...lJustifyStart } from './icons/align-horizontal-justify-start.js';
+          ╵                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-space-around.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:227:142:
+      227 │ ...talSpaceAround } from './icons/align-horizontal-space-around.js';
+          ╵                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-horizontal-space-between.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:228:145:
+      228 │ ...lSpaceBetween } from './icons/align-horizontal-space-between.js';
+          ╵                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-justify.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:229:100:
+      229 │ ... default as LucideAlignJustify } from './icons/align-justify.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:230:91:
+      230 │ ...tIcon, default as LucideAlignLeft } from './icons/align-left.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:231:94:
+      231 │ ...con, default as LucideAlignRight } from './icons/align-right.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-start-horizontal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:232:124:
+      232 │ ...eAlignStartHorizontal } from './icons/align-start-horizontal.js';
+          ╵                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-start-vertical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:233:118:
+      233 │ ...ucideAlignStartVertical } from './icons/align-start-vertical.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-distribute-center.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:234:151:
+      234 │ ...ibuteCenter } from './icons/align-vertical-distribute-center.js';
+          ╵                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-distribute-end.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:235:142:
+      235 │ ...lDistributeEnd } from './icons/align-vertical-distribute-end.js';
+          ╵                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-distribute-start.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:236:148:
+      236 │ ...tributeStart } from './icons/align-vertical-distribute-start.js';
+          ╵                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-justify-center.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:237:142:
+      237 │ ...lJustifyCenter } from './icons/align-vertical-justify-center.js';
+          ╵                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-justify-end.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:238:133:
+      238 │ ...erticalJustifyEnd } from './icons/align-vertical-justify-end.js';
+          ╵                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-justify-start.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:239:139:
+      239 │ ...calJustifyStart } from './icons/align-vertical-justify-start.js';
+          ╵                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-space-around.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:240:136:
+      240 │ ...ticalSpaceAround } from './icons/align-vertical-space-around.js';
+          ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/align-vertical-space-between.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:241:139:
+      241 │ ...calSpaceBetween } from './icons/align-vertical-space-between.js';
+          ╵                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ambulance.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:242:91:
+      242 │ ...ceIcon, default as LucideAmbulance } from './icons/ambulance.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ampersand.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:243:91:
+      243 │ ...ndIcon, default as LucideAmpersand } from './icons/ampersand.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ampersands.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:244:94:
+      244 │ ...Icon, default as LucideAmpersands } from './icons/ampersands.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/amphora.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:245:85:
+      245 │ ...mphoraIcon, default as LucideAmphora } from './icons/amphora.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/anchor.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:246:82:
+      246 │ ...s AnchorIcon, default as LucideAnchor } from './icons/anchor.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/angry.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:247:79:
+      247 │ ...t as AngryIcon, default as LucideAngry } from './icons/angry.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/annoyed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:248:85:
+      248 │ ...nnoyedIcon, default as LucideAnnoyed } from './icons/annoyed.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/antenna.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:249:85:
+      249 │ ...ntennaIcon, default as LucideAntenna } from './icons/antenna.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/anvil.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:250:79:
+      250 │ ...t as AnvilIcon, default as LucideAnvil } from './icons/anvil.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/aperture.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:251:88:
+      251 │ ...tureIcon, default as LucideAperture } from './icons/aperture.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/app-window-mac.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:252:100:
+      252 │ ...default as LucideAppWindowMac } from './icons/app-window-mac.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/app-window.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:253:91:
+      253 │ ...wIcon, default as LucideAppWindow } from './icons/app-window.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/apple.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:254:79:
+      254 │ ...t as AppleIcon, default as LucideApple } from './icons/apple.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/archive-restore.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:255:106:
+      255 │ ...ault as LucideArchiveRestore } from './icons/archive-restore.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/archive-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:256:88:
+      256 │ ...veXIcon, default as LucideArchiveX } from './icons/archive-x.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/archive.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:257:85:
+      257 │ ...rchiveIcon, default as LucideArchive } from './icons/archive.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/armchair.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:258:88:
+      258 │ ...hairIcon, default as LucideArmchair } from './icons/armchair.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-down-dash.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:259:112:
+      259 │ ...s LucideArrowBigDownDash } from './icons/arrow-big-down-dash.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:260:100:
+      260 │ ...default as LucideArrowBigDown } from './icons/arrow-big-down.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-left-dash.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:261:112:
+      261 │ ...s LucideArrowBigLeftDash } from './icons/arrow-big-left-dash.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:262:100:
+      262 │ ...default as LucideArrowBigLeft } from './icons/arrow-big-left.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-right-dash.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:263:115:
+      263 │ ...LucideArrowBigRightDash } from './icons/arrow-big-right-dash.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:264:103:
+      264 │ ...fault as LucideArrowBigRight } from './icons/arrow-big-right.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-up-dash.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:265:106:
+      265 │ ...lt as LucideArrowBigUpDash } from './icons/arrow-big-up-dash.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-big-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:266:94:
+      266 │ ...on, default as LucideArrowBigUp } from './icons/arrow-big-up.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-from-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:267:115:
+      267 │ ...LucideArrowDownFromLine } from './icons/arrow-down-from-line.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:268:103:
+      268 │ ...fault as LucideArrowDownLeft } from './icons/arrow-down-left.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-narrow-wide.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:269:121:
+      269 │ ...deArrowDownNarrowWide } from './icons/arrow-down-narrow-wide.js';
+          ╵                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:270:106:
+      270 │ ...ult as LucideArrowDownRight } from './icons/arrow-down-right.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-to-dot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:271:106:
+      271 │ ...lt as LucideArrowDownToDot } from './icons/arrow-down-to-dot.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-to-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:272:109:
+      272 │ ... as LucideArrowDownToLine } from './icons/arrow-down-to-line.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:273:97:
+      273 │ ..., default as LucideArrowDownUp } from './icons/arrow-down-up.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:274:91:
+      274 │ ...nIcon, default as LucideArrowDown } from './icons/arrow-down.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-left-from-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:275:115:
+      275 │ ...LucideArrowLeftFromLine } from './icons/arrow-left-from-line.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-left-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:276:106:
+      276 │ ...ult as LucideArrowLeftRight } from './icons/arrow-left-right.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-left-to-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:277:109:
+      277 │ ... as LucideArrowLeftToLine } from './icons/arrow-left-to-line.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:278:91:
+      278 │ ...tIcon, default as LucideArrowLeft } from './icons/arrow-left.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-right-from-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:279:118:
+      279 │ ...cideArrowRightFromLine } from './icons/arrow-right-from-line.js';
+          ╵                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-right-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:280:106:
+      280 │ ...ult as LucideArrowRightLeft } from './icons/arrow-right-left.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-right-to-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:281:112:
+      281 │ ...s LucideArrowRightToLine } from './icons/arrow-right-to-line.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:282:94:
+      282 │ ...con, default as LucideArrowRight } from './icons/arrow-right.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:283:97:
+      283 │ ..., default as LucideArrowUpDown } from './icons/arrow-up-down.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-from-dot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:284:106:
+      284 │ ...lt as LucideArrowUpFromDot } from './icons/arrow-up-from-dot.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-from-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:285:109:
+      285 │ ... as LucideArrowUpFromLine } from './icons/arrow-up-from-line.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:286:97:
+      286 │ ..., default as LucideArrowUpLeft } from './icons/arrow-up-left.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:287:100:
+      287 │ ...default as LucideArrowUpRight } from './icons/arrow-up-right.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-to-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:288:103:
+      288 │ ...ault as LucideArrowUpToLine } from './icons/arrow-up-to-line.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up-wide-narrow.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:289:115:
+      289 │ ...LucideArrowUpWideNarrow } from './icons/arrow-up-wide-narrow.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrow-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:290:85:
+      290 │ ...rowUpIcon, default as LucideArrowUp } from './icons/arrow-up.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/arrows-up-from-line.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:291:112:
+      291 │ ...s LucideArrowsUpFromLine } from './icons/arrows-up-from-line.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/asterisk.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:292:88:
+      292 │ ...riskIcon, default as LucideAsterisk } from './icons/asterisk.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/at-sign.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:293:82:
+      293 │ ... AtSignIcon, default as LucideAtSign } from './icons/at-sign.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/atom.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:294:76:
+      294 │ ...ault as AtomIcon, default as LucideAtom } from './icons/atom.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/audio-lines.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:295:94:
+      295 │ ...con, default as LucideAudioLines } from './icons/audio-lines.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/audio-waveform.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:296:103:
+      296 │ ...efault as LucideAudioWaveform } from './icons/audio-waveform.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/award.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:297:79:
+      297 │ ...t as AwardIcon, default as LucideAward } from './icons/award.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/axe.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:298:73:
+      298 │ ...default as AxeIcon, default as LucideAxe } from './icons/axe.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/baby.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:299:76:
+      299 │ ...ault as BabyIcon, default as LucideBaby } from './icons/baby.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/backpack.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:300:88:
+      300 │ ...packIcon, default as LucideBackpack } from './icons/backpack.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-alert.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:301:94:
+      301 │ ...con, default as LucideBadgeAlert } from './icons/badge-alert.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-cent.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:302:91:
+      302 │ ...tIcon, default as LucideBadgeCent } from './icons/badge-cent.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-dollar-sign.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:303:109:
+      303 │ ...t as LucideBadgeDollarSign } from './icons/badge-dollar-sign.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-euro.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:304:91:
+      304 │ ...oIcon, default as LucideBadgeEuro } from './icons/badge-euro.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-help.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:305:91:
+      305 │ ...pIcon, default as LucideBadgeHelp } from './icons/badge-help.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-indian-rupee.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:306:112:
+      306 │ ...as LucideBadgeIndianRupee } from './icons/badge-indian-rupee.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-info.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:307:91:
+      307 │ ...oIcon, default as LucideBadgeInfo } from './icons/badge-info.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-japanese-yen.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:308:112:
+      308 │ ...as LucideBadgeJapaneseYen } from './icons/badge-japanese-yen.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:309:94:
+      309 │ ...con, default as LucideBadgeMinus } from './icons/badge-minus.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-percent.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:310:100:
+      310 │ ... default as LucideBadgePercent } from './icons/badge-percent.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:311:91:
+      311 │ ...sIcon, default as LucideBadgePlus } from './icons/badge-plus.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-pound-sterling.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:312:118:
+      312 │ ...ucideBadgePoundSterling } from './icons/badge-pound-sterling.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-russian-ruble.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:313:115:
+      313 │ ... LucideBadgeRussianRuble } from './icons/badge-russian-ruble.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-swiss-franc.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:314:109:
+      314 │ ...t as LucideBadgeSwissFranc } from './icons/badge-swiss-franc.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:315:82:
+      315 │ ... BadgeXIcon, default as LucideBadgeX } from './icons/badge-x.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/badge.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:316:79:
+      316 │ ...t as BadgeIcon, default as LucideBadge } from './icons/badge.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/baggage-claim.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:317:100:
+      317 │ ... default as LucideBaggageClaim } from './icons/baggage-claim.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/ban.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:318:73:
+      318 │ ...default as BanIcon, default as LucideBan } from './icons/ban.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/banana.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:319:82:
+      319 │ ...s BananaIcon, default as LucideBanana } from './icons/banana.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bandage.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:320:85:
+      320 │ ...andageIcon, default as LucideBandage } from './icons/bandage.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/banknote.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:321:88:
+      321 │ ...noteIcon, default as LucideBanknote } from './icons/banknote.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/barcode.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:322:85:
+      322 │ ...arcodeIcon, default as LucideBarcode } from './icons/barcode.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/baseline.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:323:88:
+      323 │ ...lineIcon, default as LucideBaseline } from './icons/baseline.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bath.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:324:76:
+      324 │ ...ault as BathIcon, default as LucideBath } from './icons/bath.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/battery-charging.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:325:109:
+      325 │ ...lt as LucideBatteryCharging } from './icons/battery-charging.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/battery-full.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:326:97:
+      326 │ ...n, default as LucideBatteryFull } from './icons/battery-full.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/battery-low.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:327:94:
+      327 │ ...con, default as LucideBatteryLow } from './icons/battery-low.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/battery-medium.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:328:103:
+      328 │ ...efault as LucideBatteryMedium } from './icons/battery-medium.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/battery-warning.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:329:106:
+      329 │ ...ault as LucideBatteryWarning } from './icons/battery-warning.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/battery.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:330:85:
+      330 │ ...atteryIcon, default as LucideBattery } from './icons/battery.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/beaker.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:331:82:
+      331 │ ...s BeakerIcon, default as LucideBeaker } from './icons/beaker.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bean-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:332:85:
+      332 │ ...anOffIcon, default as LucideBeanOff } from './icons/bean-off.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bean.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:333:76:
+      333 │ ...ault as BeanIcon, default as LucideBean } from './icons/bean.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bed-double.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:334:91:
+      334 │ ...eIcon, default as LucideBedDouble } from './icons/bed-double.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bed-single.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:335:91:
+      335 │ ...eIcon, default as LucideBedSingle } from './icons/bed-single.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:336:73:
+      336 │ ...default as BedIcon, default as LucideBed } from './icons/bed.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/beef.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:337:76:
+      337 │ ...ault as BeefIcon, default as LucideBeef } from './icons/beef.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/beer-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:338:85:
+      338 │ ...erOffIcon, default as LucideBeerOff } from './icons/beer-off.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/beer.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:339:76:
+      339 │ ...ault as BeerIcon, default as LucideBeer } from './icons/beer.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bell-dot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:340:85:
+      340 │ ...llDotIcon, default as LucideBellDot } from './icons/bell-dot.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bell-electric.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:341:100:
+      341 │ ... default as LucideBellElectric } from './icons/bell-electric.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bell-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:342:91:
+      342 │ ...sIcon, default as LucideBellMinus } from './icons/bell-minus.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bell-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:343:85:
+      343 │ ...llOffIcon, default as LucideBellOff } from './icons/bell-off.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bell-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:344:88:
+      344 │ ...lusIcon, default as LucideBellPlus } from './icons/bell-plus.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bell-ring.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:345:88:
+      345 │ ...ingIcon, default as LucideBellRing } from './icons/bell-ring.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bell.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:346:76:
+      346 │ ...ault as BellIcon, default as LucideBell } from './icons/bell.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/between-vertical-end.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:347:118:
+      347 │ ...ucideBetweenVerticalEnd } from './icons/between-vertical-end.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/between-vertical-start.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:348:124:
+      348 │ ...eBetweenVerticalStart } from './icons/between-vertical-start.js';
+          ╵                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/biceps-flexed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:349:100:
+      349 │ ... default as LucideBicepsFlexed } from './icons/biceps-flexed.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bike.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:350:76:
+      350 │ ...ault as BikeIcon, default as LucideBike } from './icons/bike.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/binary.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:351:82:
+      351 │ ...s BinaryIcon, default as LucideBinary } from './icons/binary.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/binoculars.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:352:94:
+      352 │ ...Icon, default as LucideBinoculars } from './icons/binoculars.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/biohazard.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:353:91:
+      353 │ ...rdIcon, default as LucideBiohazard } from './icons/biohazard.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bird.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:354:76:
+      354 │ ...ault as BirdIcon, default as LucideBird } from './icons/bird.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bitcoin.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:355:85:
+      355 │ ...itcoinIcon, default as LucideBitcoin } from './icons/bitcoin.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/blend.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:356:79:
+      356 │ ...t as BlendIcon, default as LucideBlend } from './icons/blend.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/blinds.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:357:82:
+      357 │ ...s BlindsIcon, default as LucideBlinds } from './icons/blinds.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/blocks.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:358:82:
+      358 │ ...s BlocksIcon, default as LucideBlocks } from './icons/blocks.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bluetooth-connected.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:359:118:
+      359 │ ...LucideBluetoothConnected } from './icons/bluetooth-connected.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bluetooth-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:360:100:
+      360 │ ... default as LucideBluetoothOff } from './icons/bluetooth-off.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bluetooth-searching.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:361:118:
+      361 │ ...LucideBluetoothSearching } from './icons/bluetooth-searching.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bluetooth.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:362:91:
+      362 │ ...thIcon, default as LucideBluetooth } from './icons/bluetooth.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bold.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:363:76:
+      363 │ ...ault as BoldIcon, default as LucideBold } from './icons/bold.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bolt.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:364:76:
+      364 │ ...ault as BoltIcon, default as LucideBolt } from './icons/bolt.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bomb.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:365:76:
+      365 │ ...ault as BombIcon, default as LucideBomb } from './icons/bomb.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bone.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:366:76:
+      366 │ ...ault as BoneIcon, default as LucideBone } from './icons/bone.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-a.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:367:79:
+      367 │ ... as BookAIcon, default as LucideBookA } from './icons/book-a.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-audio.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:368:91:
+      368 │ ...oIcon, default as LucideBookAudio } from './icons/book-audio.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:369:91:
+      369 │ ...kIcon, default as LucideBookCheck } from './icons/book-check.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-copy.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:370:88:
+      370 │ ...opyIcon, default as LucideBookCopy } from './icons/book-copy.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:371:88:
+      371 │ ...ownIcon, default as LucideBookDown } from './icons/book-down.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-headphones.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:372:106:
+      372 │ ...ault as LucideBookHeadphones } from './icons/book-headphones.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-heart.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:373:91:
+      373 │ ...tIcon, default as LucideBookHeart } from './icons/book-heart.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-image.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:374:91:
+      374 │ ...eIcon, default as LucideBookImage } from './icons/book-image.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-key.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:375:85:
+      375 │ ...okKeyIcon, default as LucideBookKey } from './icons/book-key.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-lock.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:376:88:
+      376 │ ...ockIcon, default as LucideBookLock } from './icons/book-lock.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-marked.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:377:94:
+      377 │ ...con, default as LucideBookMarked } from './icons/book-marked.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:378:91:
+      378 │ ...sIcon, default as LucideBookMinus } from './icons/book-minus.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-open-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:379:103:
+      379 │ ...fault as LucideBookOpenCheck } from './icons/book-open-check.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-open-text.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:380:100:
+      380 │ ...default as LucideBookOpenText } from './icons/book-open-text.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-open.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:381:88:
+      381 │ ...penIcon, default as LucideBookOpen } from './icons/book-open.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:382:88:
+      382 │ ...lusIcon, default as LucideBookPlus } from './icons/book-plus.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-text.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:383:88:
+      383 │ ...extIcon, default as LucideBookText } from './icons/book-text.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-type.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:384:88:
+      384 │ ...ypeIcon, default as LucideBookType } from './icons/book-type.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-up-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:385:85:
+      385 │ ...kUp2Icon, default as LucideBookUp2 } from './icons/book-up-2.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:386:82:
+      386 │ ... BookUpIcon, default as LucideBookUp } from './icons/book-up.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-user.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:387:88:
+      387 │ ...serIcon, default as LucideBookUser } from './icons/book-user.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:388:79:
+      388 │ ... as BookXIcon, default as LucideBookX } from './icons/book-x.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/book.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:389:76:
+      389 │ ...ault as BookIcon, default as LucideBook } from './icons/book.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bookmark-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:390:103:
+      390 │ ...efault as LucideBookmarkCheck } from './icons/bookmark-check.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bookmark-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:391:103:
+      391 │ ...efault as LucideBookmarkMinus } from './icons/bookmark-minus.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bookmark-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:392:100:
+      392 │ ... default as LucideBookmarkPlus } from './icons/bookmark-plus.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bookmark-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:393:91:
+      393 │ ...XIcon, default as LucideBookmarkX } from './icons/bookmark-x.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bookmark.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:394:88:
+      394 │ ...markIcon, default as LucideBookmark } from './icons/bookmark.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/boom-box.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:395:85:
+      395 │ ...omBoxIcon, default as LucideBoomBox } from './icons/boom-box.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bot-message-square.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:396:112:
+      396 │ ...as LucideBotMessageSquare } from './icons/bot-message-square.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bot-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:397:82:
+      397 │ ... BotOffIcon, default as LucideBotOff } from './icons/bot-off.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:398:73:
+      398 │ ...default as BotIcon, default as LucideBot } from './icons/bot.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/box.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:399:73:
+      399 │ ...default as BoxIcon, default as LucideBox } from './icons/box.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/boxes.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:400:79:
+      400 │ ...t as BoxesIcon, default as LucideBoxes } from './icons/boxes.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/brackets.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:401:88:
+      401 │ ...ketsIcon, default as LucideBrackets } from './icons/brackets.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/brain-circuit.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:402:100:
+      402 │ ... default as LucideBrainCircuit } from './icons/brain-circuit.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/brain-cog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:403:88:
+      403 │ ...CogIcon, default as LucideBrainCog } from './icons/brain-cog.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/brain.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:404:79:
+      404 │ ...t as BrainIcon, default as LucideBrain } from './icons/brain.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/brick-wall.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:405:91:
+      405 │ ...lIcon, default as LucideBrickWall } from './icons/brick-wall.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/briefcase-business.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:406:115:
+      406 │ ...s LucideBriefcaseBusiness } from './icons/briefcase-business.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/briefcase-conveyor-belt.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:407:127:
+      407 │ ...riefcaseConveyorBelt } from './icons/briefcase-conveyor-belt.js';
+          ╵                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/briefcase-medical.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:408:112:
+      408 │ ... as LucideBriefcaseMedical } from './icons/briefcase-medical.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/briefcase.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:409:91:
+      409 │ ...seIcon, default as LucideBriefcase } from './icons/briefcase.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bring-to-front.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:410:100:
+      410 │ ...default as LucideBringToFront } from './icons/bring-to-front.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/brush.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:411:79:
+      411 │ ...t as BrushIcon, default as LucideBrush } from './icons/brush.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bug-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:412:82:
+      412 │ ... BugOffIcon, default as LucideBugOff } from './icons/bug-off.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bug-play.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:413:85:
+      413 │ ...gPlayIcon, default as LucideBugPlay } from './icons/bug-play.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bug.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:414:73:
+      414 │ ...default as BugIcon, default as LucideBug } from './icons/bug.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/building-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:415:91:
+      415 │ ...2Icon, default as LucideBuilding2 } from './icons/building-2.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/building.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:416:88:
+      416 │ ...dingIcon, default as LucideBuilding } from './icons/building.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bus-front.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:417:88:
+      417 │ ...ontIcon, default as LucideBusFront } from './icons/bus-front.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/bus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:418:73:
+      418 │ ...default as BusIcon, default as LucideBus } from './icons/bus.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cable-car.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:419:88:
+      419 │ ...CarIcon, default as LucideCableCar } from './icons/cable-car.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cable.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:420:79:
+      420 │ ...t as CableIcon, default as LucideCable } from './icons/cable.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cake-slice.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:421:91:
+      421 │ ...eIcon, default as LucideCakeSlice } from './icons/cake-slice.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cake.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:422:76:
+      422 │ ...ault as CakeIcon, default as LucideCake } from './icons/cake.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calculator.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:423:94:
+      423 │ ...Icon, default as LucideCalculator } from './icons/calculator.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-1.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:424:91:
+      424 │ ...1Icon, default as LucideCalendar1 } from './icons/calendar-1.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-arrow-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:425:115:
+      425 │ ... LucideCalendarArrowDown } from './icons/calendar-arrow-down.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-arrow-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:426:109:
+      426 │ ...t as LucideCalendarArrowUp } from './icons/calendar-arrow-up.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-check-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:427:106:
+      427 │ ...ult as LucideCalendarCheck2 } from './icons/calendar-check-2.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:428:103:
+      428 │ ...efault as LucideCalendarCheck } from './icons/calendar-check.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-clock.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:429:103:
+      429 │ ...efault as LucideCalendarClock } from './icons/calendar-clock.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-cog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:430:97:
+      430 │ ...n, default as LucideCalendarCog } from './icons/calendar-cog.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-days.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:431:100:
+      431 │ ... default as LucideCalendarDays } from './icons/calendar-days.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-fold.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:432:100:
+      432 │ ... default as LucideCalendarFold } from './icons/calendar-fold.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-heart.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:433:103:
+      433 │ ...efault as LucideCalendarHeart } from './icons/calendar-heart.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-minus-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:434:106:
+      434 │ ...ult as LucideCalendarMinus2 } from './icons/calendar-minus-2.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:435:103:
+      435 │ ...efault as LucideCalendarMinus } from './icons/calendar-minus.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:436:97:
+      436 │ ...n, default as LucideCalendarOff } from './icons/calendar-off.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-plus-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:437:103:
+      437 │ ...fault as LucideCalendarPlus2 } from './icons/calendar-plus-2.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:438:100:
+      438 │ ... default as LucideCalendarPlus } from './icons/calendar-plus.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-range.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:439:103:
+      439 │ ...efault as LucideCalendarRange } from './icons/calendar-range.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-search.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:440:106:
+      440 │ ...ault as LucideCalendarSearch } from './icons/calendar-search.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-sync.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:441:100:
+      441 │ ... default as LucideCalendarSync } from './icons/calendar-sync.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-x-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:442:94:
+      442 │ ...on, default as LucideCalendarX2 } from './icons/calendar-x-2.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:443:91:
+      443 │ ...XIcon, default as LucideCalendarX } from './icons/calendar-x.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/calendar.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:444:88:
+      444 │ ...ndarIcon, default as LucideCalendar } from './icons/calendar.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/camera-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:445:91:
+      445 │ ...fIcon, default as LucideCameraOff } from './icons/camera-off.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/camera.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:446:82:
+      446 │ ...s CameraIcon, default as LucideCamera } from './icons/camera.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/candy-cane.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:447:91:
+      447 │ ...eIcon, default as LucideCandyCane } from './icons/candy-cane.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/candy-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:448:88:
+      448 │ ...OffIcon, default as LucideCandyOff } from './icons/candy-off.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/candy.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:449:79:
+      449 │ ...t as CandyIcon, default as LucideCandy } from './icons/candy.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cannabis.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:450:88:
+      450 │ ...abisIcon, default as LucideCannabis } from './icons/cannabis.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/captions-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:451:97:
+      451 │ ...n, default as LucideCaptionsOff } from './icons/captions-off.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/car-front.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:452:88:
+      452 │ ...ontIcon, default as LucideCarFront } from './icons/car-front.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/car-taxi-front.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:453:100:
+      453 │ ...default as LucideCarTaxiFront } from './icons/car-taxi-front.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/car.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:454:73:
+      454 │ ...default as CarIcon, default as LucideCar } from './icons/car.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/caravan.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:455:85:
+      455 │ ...aravanIcon, default as LucideCaravan } from './icons/caravan.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/carrot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:456:82:
+      456 │ ...s CarrotIcon, default as LucideCarrot } from './icons/carrot.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/case-lower.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:457:91:
+      457 │ ...rIcon, default as LucideCaseLower } from './icons/case-lower.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/case-sensitive.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:458:103:
+      458 │ ...efault as LucideCaseSensitive } from './icons/case-sensitive.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/case-upper.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:459:91:
+      459 │ ...rIcon, default as LucideCaseUpper } from './icons/case-upper.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cassette-tape.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:460:100:
+      460 │ ... default as LucideCassetteTape } from './icons/cassette-tape.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cast.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:461:76:
+      461 │ ...ault as CastIcon, default as LucideCast } from './icons/cast.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/castle.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:462:82:
+      462 │ ...s CastleIcon, default as LucideCastle } from './icons/castle.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cat.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:463:73:
+      463 │ ...default as CatIcon, default as LucideCat } from './icons/cat.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cctv.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:464:76:
+      464 │ ...ault as CctvIcon, default as LucideCctv } from './icons/cctv.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-bar-decreasing.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:465:118:
+      465 │ ...ucideChartBarDecreasing } from './icons/chart-bar-decreasing.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-bar-increasing.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:466:118:
+      466 │ ...ucideChartBarIncreasing } from './icons/chart-bar-increasing.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-bar-stacked.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:467:109:
+      467 │ ...t as LucideChartBarStacked } from './icons/chart-bar-stacked.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-column-decreasing.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:468:127:
+      468 │ ...hartColumnDecreasing } from './icons/chart-column-decreasing.js';
+          ╵                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-column-stacked.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:469:118:
+      469 │ ...ucideChartColumnStacked } from './icons/chart-column-stacked.js';
+          ╵                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-gantt.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:470:94:
+      470 │ ...con, default as LucideChartGantt } from './icons/chart-gantt.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-network.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:471:100:
+      471 │ ... default as LucideChartNetwork } from './icons/chart-network.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-no-axes-column-decreasing.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:472:145:
+      472 │ ...mnDecreasing } from './icons/chart-no-axes-column-decreasing.js';
+          ╵                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-no-axes-combined.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:473:121:
+      473 │ ...deChartNoAxesCombined } from './icons/chart-no-axes-combined.js';
+          ╵                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chart-spline.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:474:97:
+      474 │ ...n, default as LucideChartSpline } from './icons/chart-spline.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/check-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:475:94:
+      475 │ ...con, default as LucideCheckCheck } from './icons/check-check.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:476:79:
+      476 │ ...t as CheckIcon, default as LucideCheck } from './icons/check.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chef-hat.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:477:85:
+      477 │ ...efHatIcon, default as LucideChefHat } from './icons/chef-hat.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cherry.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:478:82:
+      478 │ ...s CherryIcon, default as LucideCherry } from './icons/cherry.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevron-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:479:97:
+      479 │ ...n, default as LucideChevronDown } from './icons/chevron-down.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevron-first.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:480:100:
+      480 │ ... default as LucideChevronFirst } from './icons/chevron-first.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevron-last.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:481:97:
+      481 │ ...n, default as LucideChevronLast } from './icons/chevron-last.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevron-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:482:97:
+      482 │ ...n, default as LucideChevronLeft } from './icons/chevron-left.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevron-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:483:100:
+      483 │ ... default as LucideChevronRight } from './icons/chevron-right.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevron-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:484:91:
+      484 │ ...pIcon, default as LucideChevronUp } from './icons/chevron-up.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-down-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:485:106:
+      485 │ ...ult as LucideChevronsDownUp } from './icons/chevrons-down-up.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:486:100:
+      486 │ ... default as LucideChevronsDown } from './icons/chevrons-down.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-left-right-ellipsis.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:487:139:
+      487 │ ...ftRightEllipsis } from './icons/chevrons-left-right-ellipsis.js';
+          ╵                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-left-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:488:115:
+      488 │ ... LucideChevronsLeftRight } from './icons/chevrons-left-right.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:489:100:
+      489 │ ... default as LucideChevronsLeft } from './icons/chevrons-left.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-right-left.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:490:115:
+      490 │ ... LucideChevronsRightLeft } from './icons/chevrons-right-left.js';
+          ╵                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-right.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:491:103:
+      491 │ ...efault as LucideChevronsRight } from './icons/chevrons-right.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-up-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:492:106:
+      492 │ ...ult as LucideChevronsUpDown } from './icons/chevrons-up-down.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chevrons-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:493:94:
+      493 │ ...con, default as LucideChevronsUp } from './icons/chevrons-up.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/chrome.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:494:82:
+      494 │ ...s ChromeIcon, default as LucideChrome } from './icons/chrome.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/church.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:495:82:
+      495 │ ...s ChurchIcon, default as LucideChurch } from './icons/church.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cigarette-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:496:100:
+      496 │ ... default as LucideCigaretteOff } from './icons/cigarette-off.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cigarette.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:497:91:
+      497 │ ...teIcon, default as LucideCigarette } from './icons/cigarette.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:498:100:
+      498 │ ... default as LucideCircleDashed } from './icons/circle-dashed.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-dollar-sign.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:499:112:
+      499 │ ...as LucideCircleDollarSign } from './icons/circle-dollar-sign.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-dot-dashed.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:500:109:
+      500 │ ...t as LucideCircleDotDashed } from './icons/circle-dot-dashed.js';
+          ╵                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-dot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:501:91:
+      501 │ ...tIcon, default as LucideCircleDot } from './icons/circle-dot.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-ellipsis.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:502:106:
+      502 │ ...ault as LucideCircleEllipsis } from './icons/circle-ellipsis.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-equal.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:503:97:
+      503 │ ...n, default as LucideCircleEqual } from './icons/circle-equal.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-fading-arrow-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:504:121:
+      504 │ ...deCircleFadingArrowUp } from './icons/circle-fading-arrow-up.js';
+          ╵                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-fading-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:505:112:
+      505 │ ...as LucideCircleFadingPlus } from './icons/circle-fading-plus.js';
+          ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:506:91:
+      506 │ ...fIcon, default as LucideCircleOff } from './icons/circle-off.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle-slash.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:507:97:
+      507 │ ...n, default as LucideCircleSlash } from './icons/circle-slash.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circle.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:508:82:
+      508 │ ...s CircleIcon, default as LucideCircle } from './icons/circle.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/circuit-board.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:509:100:
+      509 │ ... default as LucideCircuitBoard } from './icons/circuit-board.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/citrus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:510:82:
+      510 │ ...s CitrusIcon, default as LucideCitrus } from './icons/citrus.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clapperboard.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:511:100:
+      511 │ ..., default as LucideClapperboard } from './icons/clapperboard.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:512:106:
+      512 │ ...ault as LucideClipboardCheck } from './icons/clipboard-check.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-copy.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:513:103:
+      513 │ ...efault as LucideClipboardCopy } from './icons/clipboard-copy.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-list.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:514:103:
+      514 │ ...efault as LucideClipboardList } from './icons/clipboard-list.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-minus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:515:106:
+      515 │ ...ault as LucideClipboardMinus } from './icons/clipboard-minus.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-paste.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:516:106:
+      516 │ ...ault as LucideClipboardPaste } from './icons/clipboard-paste.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-plus.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:517:103:
+      517 │ ...efault as LucideClipboardPlus } from './icons/clipboard-plus.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-type.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:518:103:
+      518 │ ...efault as LucideClipboardType } from './icons/clipboard-type.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard-x.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:519:94:
+      519 │ ...con, default as LucideClipboardX } from './icons/clipboard-x.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clipboard.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:520:91:
+      520 │ ...rdIcon, default as LucideClipboard } from './icons/clipboard.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-1.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:521:82:
+      521 │ ... Clock1Icon, default as LucideClock1 } from './icons/clock-1.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-10.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:522:85:
+      522 │ ...ock10Icon, default as LucideClock10 } from './icons/clock-10.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-11.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:523:85:
+      523 │ ...ock11Icon, default as LucideClock11 } from './icons/clock-11.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-12.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:524:85:
+      524 │ ...ock12Icon, default as LucideClock12 } from './icons/clock-12.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-2.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:525:82:
+      525 │ ... Clock2Icon, default as LucideClock2 } from './icons/clock-2.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-3.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:526:82:
+      526 │ ... Clock3Icon, default as LucideClock3 } from './icons/clock-3.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-4.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:527:82:
+      527 │ ... Clock4Icon, default as LucideClock4 } from './icons/clock-4.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-5.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:528:82:
+      528 │ ... Clock5Icon, default as LucideClock5 } from './icons/clock-5.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-6.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:529:82:
+      529 │ ... Clock6Icon, default as LucideClock6 } from './icons/clock-6.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-7.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:530:82:
+      530 │ ... Clock7Icon, default as LucideClock7 } from './icons/clock-7.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-8.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:531:82:
+      531 │ ... Clock8Icon, default as LucideClock8 } from './icons/clock-8.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-9.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:532:82:
+      532 │ ... Clock9Icon, default as LucideClock9 } from './icons/clock-9.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-alert.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:533:94:
+      533 │ ...con, default as LucideClockAlert } from './icons/clock-alert.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-arrow-down.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:534:106:
+      534 │ ...ult as LucideClockArrowDown } from './icons/clock-arrow-down.js';
+          ╵                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock-arrow-up.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:535:100:
+      535 │ ...default as LucideClockArrowUp } from './icons/clock-arrow-up.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clock.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:536:79:
+      536 │ ...t as ClockIcon, default as LucideClock } from './icons/clock.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-alert.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:537:94:
+      537 │ ...con, default as LucideCloudAlert } from './icons/cloud-alert.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-cog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:538:88:
+      538 │ ...CogIcon, default as LucideCloudCog } from './icons/cloud-cog.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-drizzle.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:539:100:
+      539 │ ... default as LucideCloudDrizzle } from './icons/cloud-drizzle.js';
+          ╵                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-fog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:540:88:
+      540 │ ...FogIcon, default as LucideCloudFog } from './icons/cloud-fog.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-hail.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:541:91:
+      541 │ ...lIcon, default as LucideCloudHail } from './icons/cloud-hail.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-lightning.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:542:106:
+      542 │ ...ault as LucideCloudLightning } from './icons/cloud-lightning.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-moon-rain.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:543:103:
+      543 │ ...fault as LucideCloudMoonRain } from './icons/cloud-moon-rain.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-moon.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:544:91:
+      544 │ ...nIcon, default as LucideCloudMoon } from './icons/cloud-moon.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-off.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:545:88:
+      545 │ ...OffIcon, default as LucideCloudOff } from './icons/cloud-off.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-rain-wind.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:546:103:
+      546 │ ...fault as LucideCloudRainWind } from './icons/cloud-rain-wind.js';
+          ╵                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-rain.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:547:91:
+      547 │ ...nIcon, default as LucideCloudRain } from './icons/cloud-rain.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-snow.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:548:91:
+      548 │ ...wIcon, default as LucideCloudSnow } from './icons/cloud-snow.js';
+          ╵                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-sun-rain.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:549:100:
+      549 │ ...default as LucideCloudSunRain } from './icons/cloud-sun-rain.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud-sun.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:550:88:
+      550 │ ...SunIcon, default as LucideCloudSun } from './icons/cloud-sun.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloud.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:551:79:
+      551 │ ...t as CloudIcon, default as LucideCloud } from './icons/cloud.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cloudy.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:552:82:
+      552 │ ...s CloudyIcon, default as LucideCloudy } from './icons/cloudy.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/clover.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:553:82:
+      553 │ ...s CloverIcon, default as LucideClover } from './icons/clover.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/club.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:554:76:
+      554 │ ...ault as ClubIcon, default as LucideClub } from './icons/club.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/code.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:555:76:
+      555 │ ...ault as CodeIcon, default as LucideCode } from './icons/code.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/codepen.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:556:85:
+      556 │ ...odepenIcon, default as LucideCodepen } from './icons/codepen.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/codesandbox.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:557:97:
+      557 │ ...on, default as LucideCodesandbox } from './icons/codesandbox.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/coffee.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:558:82:
+      558 │ ...s CoffeeIcon, default as LucideCoffee } from './icons/coffee.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cog.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:559:73:
+      559 │ ...default as CogIcon, default as LucideCog } from './icons/cog.js';
+          ╵                                                    ~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/coins.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:560:79:
+      560 │ ...t as CoinsIcon, default as LucideCoins } from './icons/coins.js';
+          ╵                                                  ~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/columns-4.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:561:88:
+      561 │ ...ns4Icon, default as LucideColumns4 } from './icons/columns-4.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/combine.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:562:85:
+      562 │ ...ombineIcon, default as LucideCombine } from './icons/combine.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/command.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:563:85:
+      563 │ ...ommandIcon, default as LucideCommand } from './icons/command.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/compass.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:564:85:
+      564 │ ...ompassIcon, default as LucideCompass } from './icons/compass.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/component.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:565:91:
+      565 │ ...ntIcon, default as LucideComponent } from './icons/component.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/computer.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:566:88:
+      566 │ ...uterIcon, default as LucideComputer } from './icons/computer.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/concierge-bell.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:567:103:
+      567 │ ...efault as LucideConciergeBell } from './icons/concierge-bell.js';
+          ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cone.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:568:76:
+      568 │ ...ault as ConeIcon, default as LucideCone } from './icons/cone.js';
+          ╵                                                   ~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/construction.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:569:100:
+      569 │ ..., default as LucideConstruction } from './icons/construction.js';
+          ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/contact.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:570:85:
+      570 │ ...ontactIcon, default as LucideContact } from './icons/contact.js';
+          ╵                                                ~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/container.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:571:91:
+      571 │ ...erIcon, default as LucideContainer } from './icons/container.js';
+          ╵                                              ~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/contrast.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:572:88:
+      572 │ ...rastIcon, default as LucideContrast } from './icons/contrast.js';
+          ╵                                               ~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cookie.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:573:82:
+      573 │ ...s CookieIcon, default as LucideCookie } from './icons/cookie.js';
+          ╵                                                 ~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/cooking-pot.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:574:94:
+      574 │ ...con, default as LucideCookingPot } from './icons/cooking-pot.js';
+          ╵                                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+X [ERROR] Could not resolve "./icons/copy-check.js"
+
+    node_modules/.pnpm/lucide-react@0.468.0_react@18.3.1/node_modules/lucide-react/dist/esm/lucide-react.js:575:91:
+      575 │ ...kIcon, default as LucideCopyCheck } from './icons/copy-check.js'
